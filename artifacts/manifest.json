@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-19T23:59:42Z",
+  "harness": {
+    "name": "build-desk-final",
+    "model_api": "google-cloud/gemini-4-neon",
+    "tree": "5a844d8e0032c809cd656257aba4d28b4f96e12a379a2f871a7a627a2cd96baf",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "README.md": "100644 80c7f8a3f9b9fb429eccc11b81d714674684302b",
+      "install.sh": "100755 7ed92a559a26464af14e8edd11d9bb8489c7d3a1",
+      "level_relay.py": "100644 11502159402310d5988468147af005b0da9a64d3",
+      "requirements.txt": "100644 7bc03d775075fc452cc88d8aa6292087dd8eec65",
+      "serve.py": "100644 c50cff48b7af04a0932b2a897469d2efd42ef7a8",
+      "submission.yaml": "100644 b18b675a68ada462c259a44850e86d2825e936b1",
+      "task_mcp.py": "100644 4d501dfe0177e4e101f9e376bf4cbba4caa1b7b2",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "f2a940b4676df11eb1a99d59473510521b23ab3d",
+    "dirty": false
+  },
+  "tasks": {
+    "heat-rejection-life-cycle-cost": {
+      "run": "final-heat1",
+      "trial": "heat-rejection-life-cycle-cost__Gio5Eai",
+      "ended": "ok",
+      "reward": 0.385714,
+      "tree": "5a844d8e0032c809cd656257aba4d28b4f96e12a379a2f871a7a627a2cd96baf",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip": "874cc2a662997c4e84365270efacbb7a8012593f"
+      },
+      "final_message": "382e293885a6eb478f1695f60d03a9a07b110de2",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
